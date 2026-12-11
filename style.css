@@ -1,0 +1,63 @@
+body {
+    font-family: Arial;
+    background-color: peachpuff;
+    color: #49382e;
+}
+
+header {
+    background-color: #806653;
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+
+nav {
+    background-color: burlywood;
+    text-align: center;
+    padding: 5px;
+}
+
+nav a {
+    color: #49382e;
+    margin: 5px;
+    font-weight: bold;
+}
+
+section {
+    text-align: center;
+    padding: 30px;
+    margin: 15px;
+}
+
+section img {
+    width: 70%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+#designs {
+    background-color: #eaded1;
+}
+
+.design {
+    width: 28%;
+    margin: 10px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.design img {
+    width: 100%;
+    height: 180px;
+}
+#designs{
+    display: flex;
+}
+footer {
+    background-color: #806653;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
